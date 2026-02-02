@@ -1,0 +1,13 @@
+flask
+flask-cors
+python-dotenv
+spacy
+pdfminer.six
+firebase-admin
+pytest
+mysql-connector-python
+pypdf
+python-docx
+google-generativeai
+gunicorn
+werkzeug
